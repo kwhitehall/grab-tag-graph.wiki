@@ -1,6 +1,7 @@
 # Using GTG
-## Download the source code and store in a folder
-There are two folders in the tarball.
+## Download the source code tarball
+Once you unzip the tarball, you will find the following two folders.
+
 code/
 * mccSearch.py contains all the functions needed 
 * mccSearchUI.py contains a command line wizard for running the program
@@ -35,7 +36,7 @@ The following assumptions are made:
 * THERE IS NO FILE CHECKING. So please ensure ALL your files are there in netCDF format. 
 
 ## GTG workflow in weather application mccSearchUI.py
-![The general workflow of the program. The dashed lines indicate optional paths.](https://raw.githubusercontent.com/wiki/kwhitehall/grab-tag-graph/workflow.png)
+![The general workflow of the program. The dashed lines indicate optional paths.](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/workflow.png)
 
 ## Successful run
 Once everything went well, the directory you indicated where outputs should be stored when prompted in the CL will be generated, and four folders should appear in it. 
