@@ -16,7 +16,10 @@ GrADsScripts/
 * cs3.gs
 
 ## How to run the GTG
-Run mccSearchUI.py (_python mccSearchUI.py_)
+Run mccSearchUI.py 
+
+`python mccSearchUI.py`
+
 mccSearchUI.py is the use of GTG for the weather application of finding mesoscale convective complexes (MCCs) in
 When you run the command line, mccSearchUI.py, there are a number of inputs that will be required.
 There are the main inputs you will have to supply (as well as their variable names in the code - especially useful for editing mainProg.py or tracing the code:
@@ -29,6 +32,5 @@ There are the main inputs you will have to supply (as well as their variable nam
 * 
 
 This is a very crude program. The following assumptions are made:
-(1)	input data are in one folder. For MERG data this is CEoriDirName and for the TRMM data this is TRMMdirName in mainProg.py.  These directories cannot be the same.
-(2)	THERE IS NO FILE CHECKING. So please ensure ALL your files are there in netCDF format. 
-(3)	 THERE IS NO FILE ERROR HANDLING. Please ensure that the MERG data and the TRMM data files are correlated temporally and spatially
+* input data are in one folder. For MERG data this is CEoriDirName and for the TRMM data this is TRMMdirName in mainProg.py.  These directories cannot be the same.
+* THERE IS NO FILE CHECKING. So please ensure ALL your files are there in netCDF format. 
