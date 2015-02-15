@@ -35,6 +35,7 @@ The following assumptions are made:
 * THERE IS NO FILE CHECKING. So please ensure ALL your files are there in netCDF format. 
 
 ## GTG workflow in weather application mccSearchUI.py
+![The general workflow of the program. The dashed lines indicate optional paths.](https://raw.githubusercontent.com/wiki/kwhitehall/grab-tag-graph/workflow.png)
 
 ## Successful run
 Once everything went well, the directory you indicated where outputs should be stored when prompted in the CL will be generated, and four folders should appear in it. 
