@@ -29,8 +29,16 @@ There are the main inputs you will have to supply (as well as their variable nam
 * TRMMdirName : this is the directory where the original TRMM data in netCDF format is stored
 * Start date and time in the format yyyymmddhr
 * End date and time in the format yyyymmddhr
-* 
 
-This is a very crude program. The following assumptions are made:
+The following assumptions are made:
 * input data are in one folder. For MERG data this is CEoriDirName and for the TRMM data this is TRMMdirName in mainProg.py.  These directories cannot be the same.
 * THERE IS NO FILE CHECKING. So please ensure ALL your files are there in netCDF format. 
+
+## GTG workflow in weather application mccSearchUI.py
+
+## Successful run
+Once everything went well, the directory you indicated where outputs should be stored when prompted in the CL will be generated, and four folders should appear in it. 
+* image/  stores all images generated from plots.
+* textFiles/ stores all the text files generated during the run, e.g. cloudElementsUserFile.txt that contains information about each cloud element identified
+* MERGnetcdfCEs/ contains the infrared data in masked netCDF files that have been generated for each cloud element identified
+* TRMMnetcdfCEs/ contains the precipitation data in clipped netCDF files that have been generated for each cloud element identified.
