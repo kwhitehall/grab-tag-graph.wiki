@@ -12,3 +12,4 @@ The GTG codebase is entirely Python. Quite a few scientific Python projects are 
 * matplotlib
 * GrADS (We used OpenGrADS grads2 Version 2.0.1.oga.1)
       - LATS4D
+  A user of the code noted that if you are GrADs v.2.1.a2 your image output format will have to be changed from .gif to .png if you receive the following error "GXPRINT error: unsupported output format" 
