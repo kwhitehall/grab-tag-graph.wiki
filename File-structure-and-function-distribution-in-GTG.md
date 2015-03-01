@@ -1,1 +1,1 @@
-![The file structure and function distribution in GTG.](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/modules.png)
+![The file structure and function distribution in GTG.](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/functions.png)
