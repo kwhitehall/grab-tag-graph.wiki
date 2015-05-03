@@ -40,11 +40,11 @@ This code base is currently being refactored to follow the [PEP8](https://www.py
    
        """
 10. Be consistent with the codebase regarding whitespaces in expressions. 
-   e.g. if a == 4: print a
-        cloudElement['time']
-        x = x*2 + 1
-        c = (a+b) / (a-b)
-        findCloudElements(mergImgs,timelist,TRMMdirName=None)
+    e.g. 
+       `if a == 4: print a`
+        `cloudElement['time']`
+        `x = x*2 + 1`
+        `c = (a+b) / (a-b)`
+        `findCloudElements(mergImgs,timelist,TRMMdirName=None)`
 
 For the generalizations of these rules, see Tim Peters' guidelines in [PEP20](https://www.python.org/dev/peps/pep-0020/). 
-
