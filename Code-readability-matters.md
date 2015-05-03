@@ -19,6 +19,7 @@ This code base is currently being refactored to follow the [PEP8](https://www.py
 9. Please write comprehensive extensive document strings for all modules, functions and classes following these standards:
    1. Place docstring below the def line.
    2. Follow the format below for the docstring
+
       """
         Purpose:: 
 		A sentence or two describing the purpose of the module, function or class
@@ -35,7 +36,7 @@ This code base is currently being refactored to follow the [PEP8](https://www.py
                 <output type> in <location> for <description>
                 e.g. plots in /images for each MCS cloud element
 			 
-	Assumptions: 
+	Assumptions:: 
    
        """
 10. Be consistent with the codebase regarding whitespaces in expressions. 
