@@ -10,7 +10,7 @@ This code base is currently being refactored to follow the [PEP8](https://www.py
 
    3. Local application/ library specific imports
 
-4. Use double-quoted strings
+4. Use single-quoted strings
 5. Class names should use the CapWords convention. 
 6. Function names should use lower_case_with_underscores
 7. Variable names should use mixedCase
