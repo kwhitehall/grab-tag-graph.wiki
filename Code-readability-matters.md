@@ -2,7 +2,7 @@ This code base is currently being refactored to follow the [PEP8](https://www.py
 
 ## A summary of important styling components for the GTG codebase 
 1. Spaces are used for indentation. NO TABS!! 
-2. Limit lines of code to a maximum of 100 characters. 
+2. Limit lines of code to a maximum of 120 characters. 
 3. Imports should ALL be placed at the top of the file in the following order
    1. Standard library imports
 
