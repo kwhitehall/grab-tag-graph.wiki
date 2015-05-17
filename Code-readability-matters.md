@@ -26,7 +26,7 @@ Use the following command to lint using the config file provide.
    1. Place docstring below the def line.
    2. Follow the format below for the docstring
 
-      """
+      '''
         Purpose:: 
 		A sentence or two describing the purpose of the module, function or class
 
@@ -44,7 +44,7 @@ Use the following command to lint using the config file provide.
 			 
 	Assumptions:: 
    
-       """
+       '''
 10. Be consistent with the codebase regarding whitespaces in expressions. 
     e.g. 
        `if a == 4: print a`
