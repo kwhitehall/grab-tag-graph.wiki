@@ -1,5 +1,4 @@
 This code base is currently being refactored to follow the [PEP8](https://www.python.org/dev/peps/pep-0008/) - Style Guide for Python. 
-
 ## A summary of important styling components for the GTG codebase 
 1. Spaces are used for indentation. NO TABS!! 
 2. Limit lines of code to a maximum of 120 characters. 
@@ -48,3 +47,9 @@ This code base is currently being refactored to follow the [PEP8](https://www.py
         `findCloudElements(mergImgs,timelist,TRMMdirName=None)`
 
 For the generalizations of these rules, see Tim Peters' guidelines in [PEP20](https://www.python.org/dev/peps/pep-0020/). 
+
+## Linting GTG code
+A configure file called gtg_lint_file is provided for use with PyLint. 
+Currently we are using Python 2.7.1 and pylint == 1.4.1 in this repo.
+Use the following command to lint using the config file provide.
+`pylint --rcfile=../gtg_lint_file <your_file>`
