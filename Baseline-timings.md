@@ -1,5 +1,5 @@
 # baselinetimings.py 
-Test data fo this script can be found in the main repo @ baselinDataDir.zip
+Test data for this script can be found in the main repo @ baselinDataDir.zip
 
 baselinetimings.py  file provides a simple runtime unittest for the major components of the GTG. Namely, 
 
@@ -12,6 +12,10 @@ baselinetimings.py  file provides a simple runtime unittest for the major compon
 (4) finding the MCC features (mccSearch.find_MCC)
 
 The timings from these components is shown on the standard output. A file is also created for the outputs within the main_directory of the outputs. 
+
+##Usage
+
+Update the user inputs between lines ~31 -35 to indicate the correct paths to the data, and the dates to process. 
 
 An example of the stdout is shown below in Figure 1.
 
