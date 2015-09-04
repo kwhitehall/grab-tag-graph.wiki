@@ -15,5 +15,5 @@ The timings from these components is shown on the standard output. A file is als
 
 An example of the stdout is shown below in Figure 1.
 
-![](images/baselineTimingsScreenshot.png)
+(https://github.com/kwhitehall/grab-tag-graph/blob/master/images/baselineTimingsScreenshot.png)
 
