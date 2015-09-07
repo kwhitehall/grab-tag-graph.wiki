@@ -48,7 +48,8 @@ Assumptions:: As it relates to the code and the repo, if necessary.
 
 
 10. Be consistent with the codebase regarding whitespaces in expressions. 
-    e.g. `if a == 4: print a`
+    
+e.g. `if a == 4: print a`
 
         `cloudElement['time']`
 
