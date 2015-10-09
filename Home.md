@@ -4,12 +4,28 @@ Grab 'em, Tag 'em, Graph 'em (GTG) is a feature detection, evolution and feature
 ##What is needed?
 The GTG codebase is entirely Python. Quite a few scientific Python projects are used. The following python modules are needed. It is suggested to use [Continuum Analytics Anaconda Python package](http://continuum.io/downloads) to install all the Python modules painlessly.   
 
-* Python 2.7.4 (We used Anaconda 1.5.1 64 bit libraries, which installed most of the dependencies.) Other module dependences: 
-* netCDF
+* Python 2.7.x (We used Anaconda 2.3.0 64 bit libraries, which installs the following dependencies.)
 * sciPy
 * NumPy
 * Networkx
 * matplotlib
+
+Other module dependences:
+* netCDF4
+
 * GrADS (We used OpenGrADS grads2 Version 2.0.1.oga.1)
       - LATS4D
-  A user of the code noted that if you are GrADs v.2.1.a2 your image output format will have to be changed from .gif to .png if you receive the following error "GXPRINT error: unsupported output format" 
+  A user of the code noted that if you are GrADs v.2.1.a2 your image output format will have to be changed from .gif to .png if you receive the following error "GXPRINT error: unsupported output format"
+
+  ### Mac OS X 10.10 Installation Steps
+  * Install [Anaconda](http://continuum.io/downloads) from Continuum Analytics
+  * Install [Homebrew](http://brew.sh/)
+  * Install HDF5 using homebrew:
+  ```bash
+  brew tap homebrew/science
+  brew install hdf5
+  ```
+  * Use pip to install netCDF4
+  ```bash
+  pip install netCDF4
+  ```
