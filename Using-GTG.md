@@ -38,6 +38,9 @@ The following assumptions are made:
 ## GTG workflow in weather application mccSearchUI.py
 ![The general workflow of the program. The dashed lines indicate optional paths.](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/workflow.png)
 
+More specifically, the findCloudElements (find_cloud_elements) is completed in a parallel fashion leveraging Python's multiprocessing libraries. This design was contributed by [Gabriel Mel de Fontenay](https://github.com/meldefon), who was a final year CS student at USC during his capstone project. The design is illustrated below.(https://github.com/kwhitehall/grab-tag-graph/blob/master/images/parallelized.png)
+
+
 ## Successful run
 Once everything went well, the directory you indicated where outputs should be stored when prompted in the CL will be generated, and four folders should appear in it. 
 * image/  stores all images generated from plots.
