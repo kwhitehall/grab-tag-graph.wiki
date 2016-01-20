@@ -1,4 +1,5 @@
 # Using GTG
+## Install all the Python Modules listed in the [what is needed](https://github.com/kwhitehall/grab-tag-graph/wiki#what-is-needed) section of the Project Home page.
 ## Download the latest release from the [Release Page](https://github.com/kwhitehall/grab-tag-graph/releases)
 Grab the release you want in either tar.gz or zip format and uncompress them on your local machine.
 
