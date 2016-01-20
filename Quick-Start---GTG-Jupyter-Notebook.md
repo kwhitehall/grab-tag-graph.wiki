@@ -21,7 +21,7 @@ From the main root directory of the project run the following commands:
 
 Now your default browser should take you to a list of available notebooks on your local machine.
 
-SCREENSHOT NEEDED
+![Initial load of the Jupyter Server](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/notebook_launch.png)
 
 Select the UserInterface.ipynb from the list and it will launch that notebook in a new browser tab.
 
@@ -42,19 +42,19 @@ On my local Mac Book I have the following (just for example)
     userVariables.startDateTime = "200908310000"
     userVariables.endDateTime = "200908312100"
 
-SCREENSHOT NEEDED
+![Corrected Variables](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/notebook_variables.png)
 
 **Run the first cell in the Notebook**
 With your cursor on the first cell click the "play" button at the top of the UI.
 When it is finished running you should see the BokehJS successfully installed with a rainbow wheel icon above the message.  If you see that message then you can run the rest of the notebook to completion.  
 
-SCREENSHOT NEEDED
+![BokehJS loaded](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/notebook_bokehJS.png)
 
-Just click the Play button and the notebook will step through each cell of code. 
+Just click the Play ![Play Button for Notebook Cell Execution](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/notebook_play_button.png) button and the notebook will step through each cell of code. 
 
 When you get to cell #6 you should see an interactive BokehJS plot similar to the one below:
 
-SCREENSHOT NEEDED
+![Example of a working data plot](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/notebook_plot_example.png)
 
 Run until completion and you will have a unittestResults.txt file with timings of each step in the notebook.  It will look something like this (your numbers will vary):
 
