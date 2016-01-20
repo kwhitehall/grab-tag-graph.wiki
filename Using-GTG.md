@@ -40,6 +40,12 @@ code/
 
 
 ## How to run the GTG
+
+### New Users (Juypter Notebook)
+
+
+
+### Advanced Users (Python Command Line)
 Run mccSearchUI.py 
 
 `python mccSearchUI.py`
