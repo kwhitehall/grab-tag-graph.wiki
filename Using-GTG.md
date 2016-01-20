@@ -45,6 +45,14 @@ code/
 ### New Users (Juypter Notebook)
 You will need to start up the Juypter Notebook server once you have all the python dependencies installed.  From the main root directory of the unzipped file run the following commands:
 
+**Unzip the sample data to help you get started**
+
+    grab-tag-graph$ unzip baselineDataDir.zip
+    grab-tag-graph$ ls datadir
+    MERG	TRMM
+
+** With the sample data unzipped you want to start up the Notebook**
+
     grab-tag-graph$ cd code
     grab-tag-graph/code$ ipython notebook
     [I 17:58:45.452 NotebookApp] Using MathJax from CDN: https://cdn.mathjax.org/mathjax/latest/MathJax.js
@@ -54,6 +62,10 @@ You will need to start up the Juypter Notebook server once you have all the pyth
     [I 17:58:45.491 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
 
 Now your default browser should take you to a list of available notebooks on your local machine.
+Select the UserInterface.ipynb from the list and it will launch that notebook in a new browser tab.
+
+**Setup the DIR paths to point at your local machine paths**
+
 
 
 
