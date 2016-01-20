@@ -46,24 +46,13 @@ The config variables are broken up into two types, **simple** variables you'd ch
 ### New Users (Jupyter Notebook)
 See our [Quick Start GTG Jupyter Notebook](https://github.com/kwhitehall/grab-tag-graph/wiki/Quick-Start---GTG-Jupyter-Notebook)
 
-### Advanced Users (Python Command Line)
-Run mccSearchUI.py 
-
-`python mccSearchUI.py`
-
-mccSearchUI.py is the use of GTG for the weather application of finding mesoscale convective complexes (MCCs) in
-When you run the command line, mccSearchUI.py, there are a number of inputs that will be required.
-There are the main inputs you will have to supply (as well as their variable names in the code - especially useful for editing mainProg.py or tracing the code:
-* mainDirStr : this is the working directory where you wish all the output files –images, textfiles, clipped netCDF files- to be store
-* There is an option to preprocess data. The program 
-* CEoriDirName : this is the directory where the original MERG data in netCDF format is stored
-* TRMMdirName : this is the directory where the original TRMM data in netCDF format is stored
-* Start date and time in the format yyyymmddhr
-* End date and time in the format yyyymmddhr
-
-The following assumptions are made:
-* input data are in one folder. For MERG data this is CEoriDirName and for the TRMM data this is TRMMdirName in mainProg.py.  These directories cannot be the same.
-* THERE IS NO FILE CHECKING. So please ensure ALL your files are there in netCDF format. 
+### Advanced Users (Python Script)
+1. Edit the variables in the **config.json** file as necessary. 
+2. Copy mainProgTemplate.py to another file e.g. 
+`cp mainProgTemplate.py firstGTGScript.py`
+3. Choose the functions to be called in the script including any metrics or plots. 
+4. Run the script. e.g. 
+`python firstGRGSCript.py`
 
 ##4.   GTG workflow in weather application mccSearchUI.py
 ![The general workflow of the program. The dashed lines indicate optional paths.](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/workflow.png)
