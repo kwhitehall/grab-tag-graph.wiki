@@ -1,10 +1,10 @@
 # Using GTG
 ## Install all the Python Modules listed in the [what is needed](https://github.com/kwhitehall/grab-tag-graph/wiki#what-is-needed) section of the Project Home page.
+
 ## Download the latest release from the [Release Page](https://github.com/kwhitehall/grab-tag-graph/releases)
 Grab the release you want in either tar.gz or zip format and uncompress them on your local machine.
 
-Note the following files
-
+Note the following files 
 **config.json**: contains the variables for the GTG. 
 The config variables are broken up into two types, **simple** variables you'd change to adjust the temporal and spatial domains and the DIRS to input files and the **advanced** variables that will change how the algorithm detects MCCs.
 
@@ -20,24 +20,24 @@ The config variables are broken up into two types, **simple** variables you'd ch
     startDateTime
     endDateTime
 
-baselineDataDir.zip: contains sample data.
+**baselineDataDir.zip**: contains sample data.
 
-code/
-* UserInterface.ipynb: notebook to use the GTG
-* iomethods.py: contains the I/O functions needed for the GTG
-* metrics.py: contains the core (atmospheric) metrics performed by the GTG
-* mccSearch.py contains all the functions needed 
-* mccSearchUI.py contains a command line wizard for running the program
-* mainProg.py contains a sample of the  general workflow of the order the modules should be called. 
-* mainProgTemplate.py the general workflow of the order the modules should be called in order to complete an evaluation. 
-* plotting.py: contains the core plotting functions for the GTG
-* utils.py: contains misc. functions needed by the GTG
-* variables.py: contains the classes for to set up the variables needed by the GTG
+**code/**
+* **UserInterface.ipynb**: notebook to use the GTG
+* **iomethods.py**: contains the I/O functions needed for the GTG
+* **metrics.py**: contains the core (atmospheric) metrics performed by the GTG
+* **mccSearch.py**: contains all the functions needed 
+* **mccSearchUI.py**: contains a command line wizard for running the program
+* **mainProg.py**: contains a sample of the  general workflow of the order the modules should be called. 
+* **mainProgTemplate.py**: the general workflow of the order the modules should be called in order to complete an evaluation. 
+* **plotting.py**: contains the core plotting functions for the GTG
+* **utils.py**: contains misc. functions needed by the GTG
+* **variables.py**: contains the classes for to set up the variables needed by the GTG
  
-* Scripts for developers *
-* gtg_lint_file: the config file for the GTG linting standards.
-* code/baselineTiming.py: script for timing individual components of the GTG
-* code/checkMERGBaseline.py: script for checking the differences between outputs from various GTG runs
+*** Scripts for developers ***
+* **gtg_lint_file**: the config file for the GTG linting standards.
+* **code/baselineTiming.py**: script for timing individual components of the GTG
+* **code/checkMERGBaseline.py**: script for checking the differences between outputs from various GTG runs
 
 
 ## How to run the GTG
@@ -72,7 +72,7 @@ The findCloudElements (find_cloud_elements) can be completed in a parallel fashi
 
 ## Successful run
 Once everything went well, the directory you indicated where outputs should be stored when prompted in the CL will be generated, and four folders should appear in it. 
-* image/  stores all images generated from plots.
-* textFiles/ stores all the text files generated during the run, e.g. cloudElementsUserFile.txt that contains information about each cloud element identified
-* MERGnetcdfCEs/ contains the infrared data in masked netCDF files that have been generated for each cloud element identified
-* TRMMnetcdfCEs/ contains the precipitation data in clipped netCDF files that have been generated for each cloud element identified.
+* **image/**:  stores all images generated from plots.
+* **textFiles/**: stores all the text files generated during the run, e.g. cloudElementsUserFile.txt that contains information about each cloud element identified
+* **MERGnetcdfCEs/**: contains the infrared data in masked netCDF files that have been generated for each cloud element identified
+* **TRMMnetcdfCEs/**: contains the precipitation data in clipped netCDF files that have been generated for each cloud element identified.
