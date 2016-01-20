@@ -50,7 +50,13 @@ When it is finished running you should see the BokehJS successfully installed wi
 
 SCREENSHOT NEEDED
 
-Just click the Play button and the notebook will step through each cell of code. When you get to cell #6 you should see an interactive BokehJS plot.  Run until completion and you will have a unittestResults.txt file with timings of each step in the notebook.  It will look something like this (your numbers will vary):
+Just click the Play button and the notebook will step through each cell of code. 
+
+When you get to cell #6 you should see an interactive BokehJS plot similar to the one below:
+
+SCREENSHOT NEEDED
+
+Run until completion and you will have a unittestResults.txt file with timings of each step in the notebook.  It will look something like this (your numbers will vary):
 
     1 ¬
     2  Timing results for 200908310000 to 200908312100¬
