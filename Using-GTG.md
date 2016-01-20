@@ -1,5 +1,7 @@
 # Using GTG
-## Download the source code tarball
+## Download the latest release from the [Release Page](https://github.com/kwhitehall/grab-tag-graph/releases)
+Grab the release you want in either tar.gz or zip format and uncompress them on your local machine.
+
 Note the following files
 
 config.json: contains the variables for the GTG. Users should edit these variables here.
