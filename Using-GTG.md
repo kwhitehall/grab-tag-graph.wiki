@@ -4,7 +4,20 @@ Grab the release you want in either tar.gz or zip format and uncompress them on 
 
 Note the following files
 
-config.json: contains the variables for the GTG. Users should edit these variables here.
+**config.json**: contains the variables for the GTG. 
+The config variables are broken up into two types, **simple** variables you'd change to adjust the temporal and spatial domains and the DIRS to input files and the **advanced** variables that will change how the algorithm detects MCCs.
+
+**Simple** Variables (you want to change these before running the code):
+
+    LATMAX
+    LATMIN
+    LONMIN
+    LONMAX
+    DIRS.CEoriDirName
+    DIRS.mainDirStr
+    DIRS.TRMMdirName
+    startDateTime
+    endDateTime
 
 baselineDataDir.zip: contains sample data.
 
