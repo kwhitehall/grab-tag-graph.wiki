@@ -56,7 +56,11 @@ When you get to cell #6 you should see an interactive BokehJS plot similar to th
 
 ![Example of a working data plot](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/notebook_plot_example.png)
 
-Run until completion and you will have a unittestResults.txt file with timings of each step in the notebook.  It will look something like this (your numbers will vary):
+Run until completion and you will have a unittestResults.txt file with timings of each step in the notebook. Navigate to the path entered for **userVariables.DIRS['mainDirStr']** to find this file, and the others generated during the GTG run.  
+
+![Example of GTG outputs file structure](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/notebook_outputs_FS_example.png)
+
+The unittestResults.txt file will look something like this (your numbers will vary):
 
     1 ¬
     2  Timing results for 200908310000 to 200908312100¬
