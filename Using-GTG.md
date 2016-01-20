@@ -1,20 +1,28 @@
 # Using GTG
 ## Download the source code tarball
-Once you unzip the tarball, you will find the following two folders.
+Note the following files
+
+config.json: contains the variables for the GTG. Users should edit these variables here.
+
+baselineDataDir.zip: contains sample data.
 
 code/
+* UserInterface.ipynb: notebook to use the GTG
+* iomethods.py: contains the I/O functions needed for the GTG
+* metrics.py: contains the core (atmospheric) metrics performed by the GTG
 * mccSearch.py contains all the functions needed 
 * mccSearchUI.py contains a command line wizard for running the program
 * mainProg.py contains a sample of the  general workflow of the order the modules should be called. 
 * mainProgTemplate.py the general workflow of the order the modules should be called in order to complete an evaluation. 
+* plotting.py: contains the core plotting functions for the GTG
+* utils.py: contains misc. functions needed by the GTG
+* variables.py: contains the classes for to set up the variables needed by the GTG
+ 
+* Scripts for developers *
+* gtg_lint_file: the config file for the GTG linting standards.
+* code/baselineTiming.py: script for timing individual components of the GTG
+* code/checkMERGBaseline.py: script for checking the differences between outputs from various GTG runs
 
-GrADsScripts/
-* accuTRMM.gs
-* c3.gs
-* cloudElementVars_template
-* cloudElementVars_template2
-* cs1.gs
-* cs3.gs
 
 ## How to run the GTG
 Run mccSearchUI.py 
