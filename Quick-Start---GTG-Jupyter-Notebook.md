@@ -19,11 +19,11 @@ From the main root directory of the project run the following commands:
     [I 17:58:45.491 NotebookApp] The IPython Notebook is running at: http://localhost:8888/
     [I 17:58:45.491 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
 
-Now your default browser should take you to a list of available notebooks on your local machine.
+**Now your default browser should take you to a list of available notebooks on your local machine.**
 
 ![Initial load of the Jupyter Server](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/notebook_launch.png)
 
-Select the UserInterface.ipynb from the list and it will launch that notebook in a new browser tab.
+**Select the UserInterface.ipynb from the list and it will launch that notebook in a new browser tab.**
 
 **Setup the DIR paths to point at your local machine paths and adjust the time frame**
 Within the In[1]: cell you need to update the following variables:
@@ -50,7 +50,7 @@ When it is finished running you should see the BokehJS successfully installed wi
 
 ![BokehJS loaded](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/notebook_bokehJS.png)
 
-Just click the "play" button to step through each cell of code. 
+**Just click the "play" button to step through each cell of code.**
 
 When you get to cell #6 you should see an interactive BokehJS plot similar to the one below:
 
