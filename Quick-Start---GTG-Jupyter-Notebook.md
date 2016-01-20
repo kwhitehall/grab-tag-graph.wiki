@@ -45,12 +45,12 @@ On my local Mac Book I have the following (just for example)
 ![Corrected Variables](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/notebook_variables.png)
 
 **Run the first cell in the Notebook**
-With your cursor on the first cell click the "play" button at the top of the UI.
+With your cursor on the first cell click the "play" ![Play Button for Notebook Cell Execution](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/notebook_play_button.png) button at the top of the UI.
 When it is finished running you should see the BokehJS successfully installed with a rainbow wheel icon above the message.  If you see that message then you can run the rest of the notebook to completion.  
 
 ![BokehJS loaded](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/notebook_bokehJS.png)
 
-Just click the Play ![Play Button for Notebook Cell Execution](https://github.com/kwhitehall/grab-tag-graph/blob/master/images/notebook_play_button.png) button and the notebook will step through each cell of code. 
+Just click the "play" button to step through each cell of code. 
 
 When you get to cell #6 you should see an interactive BokehJS plot similar to the one below:
 
