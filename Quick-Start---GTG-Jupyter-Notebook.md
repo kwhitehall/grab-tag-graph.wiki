@@ -9,7 +9,7 @@ From the main root directory of the project run the following commands:
     grab-tag-graph$ ls datadir
     MERG	TRMM
 
-** With the sample data unzipped you want to start up the Notebook**
+**With the sample data unzipped you want to start up the Notebook**
 
     grab-tag-graph$ cd code
     grab-tag-graph/code$ ipython notebook
