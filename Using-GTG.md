@@ -42,8 +42,8 @@ code/
 
 ## How to run the GTG
 
-### New Users (Juypter Notebook)
-You will need to start up the Juypter Notebook server once you have all the python dependencies installed.  From the main root directory of the unzipped file run the following commands:
+### New Users (Jupyter Notebook)
+You will need to start up the Jupyter Notebook server once you have all the python dependencies installed.  From the main root directory of the unzipped file run the following commands:
 
 **Unzip the sample data to help you get started**
 
@@ -65,7 +65,23 @@ Now your default browser should take you to a list of available notebooks on you
 Select the UserInterface.ipynb from the list and it will launch that notebook in a new browser tab.
 
 **Setup the DIR paths to point at your local machine paths**
+Within the In[1]: cell you need to update the following variables:
 
+    userVariables.DIRS['mainDirStr'] = "/path/to/store/results"
+    userVariables.DIRS['TRMMdirName'] = "/path/to/TRMM/data"
+    userVariables.DIRS['CEoriDirName'] = "/path/to/MERG/data"
+
+On my local Mac Book I have the following (just for example)
+
+    userVariables.DIRS['mainDirStr'] = "/Users/cgoodale/grab-tag-graph/datadir/OUTPUT"
+    userVariables.DIRS['TRMMdirName'] = "/Users/cgoodale/grab-tag-graph/datadir/TRMM"
+    userVariables.DIRS['CEoriDirName'] = "/Users/cgoodale/grab-tag-graph/datadir/MERG"
+
+**Run the first cell in the Notebook**
+With your cursor on the first cell click the "play" button at the top of the UI.
+When it is finished running you should see the BokehJS successfully installed with a rainbow wheel icon above the message.  If you see that message then you can run the rest of the notebook to completion.  
+
+Just click the Play button and the notebook will step through each cell of code.
 
 
 
