@@ -13,9 +13,9 @@ The GTG codebase is entirely Python. Quite a few scientific Python projects are 
 Other module dependences:
 * netCDF4
 
-* GrADS (We used OpenGrADS grads2 Version 2.0.1.oga.1)
+* GrADS (We used OpenGrADS grads2 Version 2.0.1.oga.1).This is only needed if you need to convert a raw binary file to netCDF.
       - LATS4D
-  A user of the code noted that if you are GrADs v.2.1.a2 your image output format will have to be changed from .gif to .png if you receive the following error "GXPRINT error: unsupported output format"
+  A user of the code noted that if you are GrADS v.2.1.a2 your image output format will have to be changed from .gif to .png if you receive the following error "GXPRINT error: unsupported output format"
 
   ### Mac OS X 10.10 Installation Steps
   * Install [Anaconda](http://continuum.io/downloads) from Continuum Analytics
