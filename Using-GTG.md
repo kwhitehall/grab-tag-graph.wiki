@@ -43,6 +43,17 @@ code/
 ## How to run the GTG
 
 ### New Users (Juypter Notebook)
+You will need to start up the Juypter Notebook server once you have all the python dependencies installed.  From the main root directory of the unzipped file run the following commands:
+
+    grab-tag-graph$ cd code
+    grab-tag-graph/code$ ipython notebook
+    [I 17:58:45.452 NotebookApp] Using MathJax from CDN: https://cdn.mathjax.org/mathjax/latest/MathJax.js
+    [I 17:58:45.491 NotebookApp] Serving notebooks from local directory: /Users/cgoodale/grab-tag-graph/code
+    [I 17:58:45.491 NotebookApp] 0 active kernels 
+    [I 17:58:45.491 NotebookApp] The IPython Notebook is running at: http://localhost:8888/
+    [I 17:58:45.491 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+
+Now your default browser should take you to a list of available notebooks on your local machine.
 
 
 
