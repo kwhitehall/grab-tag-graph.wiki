@@ -3,6 +3,7 @@
 2. Clone your fork to working on.
 3. Check out the [Code readability matters](https://github.com/kwhitehall/grab-tag-graph/wiki/Code-readability-matters) page for notes on linting rules with respect to this repo. 
 
+
 ## Issue tracking in the grab-tag-graph repo
 Create an issue in the main repo that you would to address. 
    - Use the present tense.
