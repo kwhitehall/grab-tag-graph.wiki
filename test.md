@@ -1,1 +1,0 @@
-![otherlocation](https://github.com/kwhitehall/scored/blob/master/docs/img/scored_logo.png)
